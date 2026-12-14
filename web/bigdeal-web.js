@@ -1,6 +1,6 @@
 /*
  * Page logic for the Big Deal web front end, shared by
- *   BigDeal/web/index.html                         (plain page)
+ *   BigDeal/web/bigdeal.html                       (stand-alone page)
  *   bigdealbridge-website/dealtournament/index.html (BigDealBridge.com page)
  *
  * Load bigdeal.js (the WebAssembly build) first, then this file, at the end of <body>.
