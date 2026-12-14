@@ -1,5 +1,5 @@
-Big Deal - Tournament Dealing (offline web version)
-====================================================
+Big Deal - Truly Random Bridge Deals (offline web version)
+===========================================================
 
 Big Deal by Hans van Staveren, the dealing program used at international
 bridge championships since 2000, packaged to run in your web browser.

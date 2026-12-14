@@ -35,9 +35,9 @@ To put the plain page on a static host, copy `bigdeal.html`, `bigdeal.js` and
 `bigdeal-web.js` into a folder there (rename `bigdeal.html` to `index.html` if you
 want it served as the folder's default page).
 
-The BigDealBridge.com page (`bigdealbridge-website/dealtournament/index.html`) has its own
+The BigDealBridge.com page (`bigdealbridge-website/randomdeals/index.html`) has its own
 site-styled HTML but uses these same two scripts. After changing either of them here,
-copy them into `bigdealbridge-website/dealtournament/`.
+copy them into `bigdealbridge-website/randomdeals/`.
 
 ## Rebuilding bigdeal.js
 
