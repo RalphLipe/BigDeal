@@ -36,6 +36,7 @@
     background: var(--accent); color: var(--accent-ink); cursor: pointer;
   }
   button:disabled { opacity: .55; cursor: default; }
+  .remember { display: flex; gap: 8px; align-items: center; margin: 0 0 16px; font-size: 14px; color: var(--muted); cursor: pointer; }
   #status { margin-top: 16px; min-height: 1.5em; white-space: pre-wrap; }
   #status.error { color: var(--err); }
   footer { color: var(--muted); font-size: 13px; margin-top: 24px; }
@@ -84,6 +85,7 @@
       </div>
     </fieldset>
 
+    <label class="remember"><input type="checkbox" id="remember"> Remember my choices on this device</label>
     <button id="go" type="submit" disabled>Loading…</button>
     <div id="status" role="status" aria-live="polite"></div>
   </form>
