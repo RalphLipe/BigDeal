@@ -15,8 +15,8 @@ no cost: it works on GitHub Pages or any static host.
 | `zip-readme.txt` | The `README.txt` that goes inside the zip. |
 
 `bigdeal-web.js` is shared. Any page can use it by containing elements with the ids
-`f` (the form), `count`, `first`, `formats` (an empty container), `name`, `owner`,
-`go` (the submit button) and `status`, then loading the two scripts at the end of `<body>`:
+`f` (the form), `count`, `first`, `formats` (an empty container), `name`,
+`go` (the submit button) and `status` (plus, optionally, a `remember` checkbox), then loading the two scripts at the end of `<body>`:
 
     <script src="bigdeal.js"></script>
     <script src="bigdeal-web.js"></script>
