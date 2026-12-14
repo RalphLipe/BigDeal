@@ -1,17 +1,31 @@
 # Big Deal in the browser
 
-`index.html` + `bigdeal.js` are a complete, static web app: Big Deal compiled to
-WebAssembly, running entirely in the user's browser. No server, no cost, works on
-GitHub Pages (or any static host).
+Big Deal compiled to WebAssembly, running entirely in the user's browser. No server,
+no cost: it works on GitHub Pages or any static host.
 
-## Deploying to GitHub Pages
+## Files
 
-Copy these two files into your Pages site, e.g. into a `bigdeal/` folder:
+| File             | What it is |
+|------------------|------------|
+| `bigdeal.js`     | Big Deal itself, compiled to WebAssembly (the .wasm is embedded). Built by `build.sh`. |
+| `bigdeal-web.js` | Page logic: format checkboxes, running Big Deal, zipping and downloading the output. |
+| `index.html`     | A plain page with just the dealing form. |
+| `build.sh`       | Rebuilds `bigdeal.js` from the C sources. |
 
-    web/index.html  ->  <your-site>/bigdeal/index.html
-    web/bigdeal.js  ->  <your-site>/bigdeal/bigdeal.js
+`bigdeal-web.js` is shared. Any page can use it by containing elements with the ids
+`f` (the form), `count`, `first`, `formats` (an empty container), `name`, `owner`,
+`go` (the submit button) and `status`, then loading the two scripts at the end of `<body>`:
 
-Commit and push; the page is then at `https://<your-site>/bigdeal/`.
+    <script src="bigdeal.js"></script>
+    <script src="bigdeal-web.js"></script>
+
+## Deploying
+
+Copy `index.html`, `bigdeal.js` and `bigdeal-web.js` into a folder on any static host.
+
+The BigDealBridge.com page (`bigdealbridge-website/dealtournament/index.html`) has its own
+site-styled HTML but uses these same two scripts. After changing either of them here,
+copy them into `bigdealbridge-website/dealtournament/`.
 
 ## Rebuilding bigdeal.js
 
