@@ -13,3 +13,4 @@ deallog.txt
 *.exe
 *.ini
 *.goe
+.DS_Store
